@@ -1,0 +1,132 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #fff0f5;
+}
+
+/* Encabezado */
+header {
+    background: #e03769;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+header nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Sección principal */
+.hero {
+    background: url("fondo2.jpg") no-repeat center center/cover;
+    color: #4a3333;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 2.5em;
+}
+
+.hero button {
+    background: #ff1457;
+    color: black;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.hero button:hover {
+    background: #e8acac;
+}
+
+/* Galería de productos */
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 250px;
+    padding: 15px;
+    transition: transform 0.3s;
+}
+
+.card img {
+    width: 90%;
+    border-radius: 10px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Secciones */
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+section p{
+    text-align: justify;
+}
+section h2 {
+    color: #ff0c71;
+}
+
+/* Formulario */
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form input, form textarea, form button {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    background: #ff5c8a;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #e64a72;
+}
+
+/* Pie de página */
+footer {
+    background: #f48773;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

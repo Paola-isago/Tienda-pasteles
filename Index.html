@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulce Sabor | Tienda de Pasteles y Postres</title>
+    <meta name="description" content="Dulce Sabor - Pasteles y postres deliciosos hechos con amor. Encuentra tartas, cupcakes, galletas y mucho más.">
+    <meta name="keywords" content="pasteles, postres, cupcakes, galletas, repostería, dulces">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+        <h1>Dulce Sabor</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección principal -->
+    <section id="inicio" class="hero">
+        <h2>Bienvenido a Dulce Sabor</h2>
+        <h3>Los mejores pasteles y postres para endulzar tu vida </h3>
+        <button onclick="mostrarAlerta()">Ver promociones</button>
+    </section>
+
+    <!-- Productos -->
+    <section id="productos">
+        <h2>Nuestros Productos</h2>
+        <div class="galeria">
+            <div class="card">
+                <img src="pasteldechocolate.jpg" alt="Pastel de chocolate">
+                <h3>Pastel de Chocolate</h3>
+                <p>Suave, esponjoso y con cobertura de chocolate amargo y fresas frescas.</p>
+            </div>
+            <div class="card">
+                <img src="cupcakes.jpg" alt="Cupcakes de fresa">
+                <h3>Cupcakes de Fresa</h3>
+                <p>Decorados con crema, mermelada de fresa y fresas frescas.</p>
+            </div>
+            <div class="card">
+                <img src="galletas2.jpg" alt="Galletas caseras">
+                <h3>Galletas Caseras</h3>
+                <p>Perfectas para acompañar con café o leche.</p>
+            </div>
+            <div class="card">
+                <img src="chocoflan1.jpg" alt="Chocoflan">
+                <h3>Chocoflan</h3>
+                <p>Chocoflan de 6” decorado con dulce de leche, nuez y fresa natural.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section id="nosotros">
+        <h2>Sobre Nosotros</h2>
+        <p>En <strong>Dulce Sabor</strong>,creemos firmemente que la repostería es un arte. Cada uno de nuestros pasteles y postres es una obra de amor y dedicación, creada para deleitar tus sentidos y celebrar los momentos más especiales de tu vida.Utilizamos únicamente los ingredientes de la más alta calidad, seleccionados con esmero para garantizar un sabor puro y exquisito. Aquí, cada ingrediente cuenta una historia y contribuye a la magia final.<p>
+        <center>
+            <img src="reposteria1.jpg" width="400" height="300">
+        </center>
+        <p>Nuestra filosofía es simple: no hay atajos para la perfección. La paciencia, el cuidado y la pasión son los pilares de cada creación que sale de nuestro horno.Desde pasteles clásicos que te transportarán a tu infancia hasta creaciones innovadoras que sorprenderán a tus invitados.</p>
+        <center>
+            <img src="img1.jpg" width="400" height="300">
+        </center>
+        En Dulce Sabor encontrarás el postre perfecto para cualquier ocasión. Cada bocado está lleno de la calidad y el cariño que nos definen.Gracias por confiar en nosotros para endulzar tus celebraciones. Descubre el arte de la repostería y la pasión en cada bocado.</p>
+        <center>
+            <img src="img3.jpg" width="400" height="300">
+        </center>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+        <h2>Contáctanos</h2>
+        <form onsubmit="enviarFormulario(event)">
+            <input type="text" placeholder="Tu nombre" required>
+            <input type="email" placeholder="Tu correo" required>
+            <textarea placeholder="Escribe tu mensaje" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2025 Dulce Sabor | Diseñado para proyecto COBAEV</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
